@@ -209,7 +209,6 @@ https://www.qijishow.com/down/Topaz%20Video%20AI.html
 https://www.423down.com/14531.html
 
 
-
 ## 大语言模型
 
 两张22G 跑千问, 100+tps,有两个项目,都是同个作者:
@@ -223,3 +222,12 @@ https://github.com/weicj/2080Ti-LLM-Toolbox
 单卡跑千问 Ninfer : https://github.com/1314521gjy/ninfer-fusion-kvmem  // 目前bug比较多,但速度比较快
 单卡GGUF 千问量化版,最高可到50tps,上下文还能拉到255k ,内存最好32G以上
 https://huggingface.co/finex666/models
+
+## MCP 提供
+###  3D建模
+提供给AI的建模工具:https://github.com/wrong-nebula/sculta 
+
+### 爬虫
+无头浏览器 obscura https://www.obscura.sh/
+
+
