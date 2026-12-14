@@ -139,6 +139,11 @@ https://huggingface.co/linjian257/qwen3vl_32b_minimax_h3_int8_convrot_uncensored
 
 破限lora: https://huggingface.co/Serenak/chilloutmix/blob/main/MysticXXX_MMH3-V1.safetensors 建议用v1,因为它可以顺带可以去油腻,不破限时候也可以用. 也有V4你如果重点在破限可以试试https://huggingface.co/Serenak/chilloutmix/tree/main
 
+十八禁lora
+介绍:https://huggingface.co/Sentinel7/h3/blob/main/2834417/3446189/README.md
+下载:https://huggingface.co/Sentinel7/h3/resolve/main/2834417/3446189/HMNSFW-Extreme-Realism.safetensors?download=true
+
+
 
 ## 提示词:
 
