@@ -67,6 +67,9 @@ https://github.com/T8mars/comfyui-minimax-h3-audio-T8
 
 ## 加速(选一个)
 
+#### PI H3
+https://www.bilibili.com/video/BV1dVyYzmEH5/?vd_source=21da82be5ada7380d6171c0726234845
+
 #### 4步/8步/3步lora:
 
 ##### 阿里TaoMate三步lora
