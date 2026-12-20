@@ -221,14 +221,15 @@ https://github.com/weicj/vLLM-2080Ti-Definitive // 可以到200tps,依赖nvlink
 
 https://github.com/weicj/2080Ti-LLM-Toolbox 
 
-单卡跑千问4 
-https://github.com/2954-ly/shale  
-1m上下文 最高500+token
+### shale
+https://github.com/2954-ly/shale  // 1m上下文 最高500+token(只支持IQ3) , 如果双卡加nvlink(支持Q4), 最高900+ ,牺牲了灵活性
 
-单卡跑千问 Strata:https://github.com/Niko1221/Strata/blob/main/README.zh-CN.md 要求物理内存至少32G (32G可以跑Coder) 建议64G以上,虚拟内存会很卡
+### Strata 
+单卡跑千问 Strata:https://github.com/Niko1221/Strata/blob/main/README.zh-CN.md  // 要求物理内存至少32G (32G可以跑Coder) 建议64G以上,虚拟内存会很卡
+
+### Ninfer
 单卡跑千问 Ninfer : https://github.com/1314521gjy/ninfer-fusion-kvmem  // 目前bug比较多,但速度比较快
-单卡GGUF 千问量化版,最高可到50tps,上下文还能拉到255k ,内存最好32G以上
-https://huggingface.co/finex666/models
+
 
 ## MCP 提供
 ###  3D建模
